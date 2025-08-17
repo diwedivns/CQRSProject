@@ -1,0 +1,5 @@
+D:\ProjectsFolder\CQRSProject\obj\Debug\net9.0\CQRSProject.csproj.AssemblyReference.cache
+D:\ProjectsFolder\CQRSProject\obj\Debug\net9.0\CQRSProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjectsFolder\CQRSProject\obj\Debug\net9.0\CQRSProject.AssemblyInfoInputs.cache
+D:\ProjectsFolder\CQRSProject\obj\Debug\net9.0\CQRSProject.AssemblyInfo.cs
+D:\ProjectsFolder\CQRSProject\obj\Debug\net9.0\CQRSProject.csproj.CoreCompileInputs.cache
